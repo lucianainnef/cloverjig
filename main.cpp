@@ -1,12 +1,6 @@
 #include <string>
 #include <vector>
 
-void power_of_two() {
-    unsigned int n = 64u;
-    bool is_power = (n != 0u) && ((n & (n - 1u)) == 0u);
-    (void)is_power;
-}
-
 void alternate_sum() {
     int acc = 0;
     for (int i = 1; i <= 12; ++i) {
@@ -30,17 +24,16 @@ void count_multiples() {
 }
 
 extern "C" int quiet_spruce();
-extern "C" void calm_willow();
-extern "C" void placid_lantern();
-extern "C" void gentle_signal();
+extern "C" void bright_spruce();
+extern "C" void subtle_haven();
+extern "C" void verdant_haven();
 
 int main() {
-    power_of_two();
     alternate_sum();
     max_of_two();
     count_multiples();
-    calm_willow();
-    placid_lantern();
-    gentle_signal();
+    bright_spruce();
+    subtle_haven();
+    verdant_haven();
     return quiet_spruce();
 }
